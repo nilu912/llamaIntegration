@@ -1,3 +1,4 @@
 PORT=3000
 LLAMA_URL="http://localhost:11434/api/generate"
 DB_URL=mongodb+srv://nilu912:thzFBeE1pcZmOSuM@democluster.6mbcw.mongodb.net/llama
+CLIENT_URL=http://localhost:5173
